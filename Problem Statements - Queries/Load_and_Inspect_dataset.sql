@@ -1,3 +1,4 @@
+# Create a database or schema if it does not exist in databse.
 CREATE DATABASE if not exists rapido_analysis;
 
 USE rapido_analysis;
@@ -6,15 +7,12 @@ USE rapido_analysis;
 SELECT DATABASE();
 
 -- Verify the import
+-- Check the tables
 SHOW TABLES;
 SELECT * FROM users LIMIT 5;
 SELECT * FROM rides LIMIT 5;
 
--- Check the tables
-USE rapido_analysis;
-SHOW TABLES;
-
--- Check the number of rows in both tables
+-- Check the number of rows (count all rows) in both tables
 SELECT COUNT(*) AS total_users
 FROM users;
 SELECT COUNT(*) AS total_rides
@@ -22,7 +20,6 @@ FROM rides;
 
 -- Check the column names
 DESCRIBE users;
-
 DESCRIBE rides;
 
 -- Count the total rides
